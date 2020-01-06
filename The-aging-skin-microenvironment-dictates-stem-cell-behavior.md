@@ -28,6 +28,7 @@ It contains source code for generating Fig 1B.
 
 Besides, an R shiny app is built to identify cell types. [scRNAseq-MouseSkin](https://weillcornellmed.shinyapps.io/MouseSkin/)
 
+![](https://github.com/nyuhuyang/scRNAseq-MouseSkin/blob/master/Figs/Rshiny.png)
 
 [3 SingleR.R](https://github.com/nyuhuyang/scRNAseq-MouseSkin/blob/master/R/SingleR.R)
 
