@@ -15,6 +15,7 @@ Raw counts data and processed Seurat object will be released after the final pub
 
 #### **1. Data preprocess**
 [1 Seurat_setup.R](https://github.com/nyuhuyang/scRNAseq-MouseSkin/blob/master/R/Seurat_setup.R)
+
 Move Cell ranger output foder under `data`.
 This script uses Seurat 2 to read the result from the Cell ranger outputs, perform normalization, scaling, dimension reduction, and unsupervised-clustering. The output Seurat object will be saved in the file `data/MouseSkin_{date}.Rda`
 
