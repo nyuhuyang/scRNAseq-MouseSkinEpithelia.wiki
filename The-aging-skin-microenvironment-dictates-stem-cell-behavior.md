@@ -26,7 +26,7 @@ This script uses Seurat 2 to read the result from the Cell ranger outputs, perfo
 This script uses predefined cell type markers to identify cell types manually.
 ![](https://github.com/nyuhuyang/scRNAseq-MouseSkin/blob/master/Figs/F1B_dotplot.jpeg)
 
-Besides, an R shiny app is built to identify cell types. [scRNAseq-MouseSkin](https://weillcornellmed.shinyapps.io/MouseSkin/)
+Besides, an R shiny app is built to identify cell types. [scRNAseq-MouseSkinEpithelia](https://weillcornellmed.shinyapps.io/MouseSkin/)
 
 ![](https://github.com/nyuhuyang/scRNAseq-MouseSkin/blob/master/Figs/Rshiny.png)
 
