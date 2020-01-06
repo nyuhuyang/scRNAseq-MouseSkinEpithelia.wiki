@@ -1,6 +1,6 @@
 # **The aging skin microenvironment dictates stem cell behavior**
 
-This project provides the code developed in the study of Yejing Ge _et al._ **_"The aging skin microenvironment dictates stem cell behavior"_**. It focuses on comparing Young vs. Aged mouse skin with single-cell RNA-seq.
+This project provides the code developed in the study of Yejing Ge _et al._ **_"The aging skin microenvironment dictates stem cell behavior"_**. It focuses on comparing Young vs. Aged mouse skin epithelium with single-cell RNA-seq.
 
 ## **Requirements**
 
